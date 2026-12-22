@@ -14,6 +14,6 @@ Record when the problem began and ended, including the UTC offset. Compare the s
 
 Current sockets and historic traffic totals answer different questions. The task manager cannot infer past peers from byte counters. Keep the original measurements and avoid posting full endpoint data publicly.
 
-### Optional experiment
+### Check which TCP peers were observed
 
-If the issue keeps coming back, the [[Network timeline]] experiment can record gateway response times and TCP retransmissions alongside application traffic. It runs separately in PowerShell and a browser. The desktop app works without it.
+If TCP history was enabled before the incident, use `get_history_connections` for the same time window. Match the process ID and start time to distinguish programs that reused a PID. Check the state of each observation. A connection attempt can fail, and several peers can share the same program traffic total. See [[Network access]] for an example and limitations.

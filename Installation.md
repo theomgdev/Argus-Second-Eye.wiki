@@ -6,7 +6,7 @@
 - **Portable** — Choose the other executable for your architecture. Start as a standard user. Replace the file manually when a new version is available.
 - **Source** — Follow the [Windows build instructions](https://github.com/theomgdev/Argus-Second-Eye#build-on-windows). Each release includes `SOURCE.txt` with the commit used for the build.
 
-English is selected on first launch. You can change the language in Settings. If you used the early 0.9.2 preview, download a published build once to switch to the new update keys.
+After 0.10.7 the default follows your Windows display language and preferred languages, with English as the fallback. A translation you explicitly saved in Settings takes priority. On 0.10.7 you can select the system language manually. If you used the early 0.9.2 preview, download a published build once to switch to the new update keys.
 
 ### Choose a permission level
 
