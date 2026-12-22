@@ -1,6 +1,6 @@
 ### İlk kullanım
 
-Argus Second Eye, Cahit Karahan'ın bağımsız olarak geliştirdiği bir Argus fork'udur. Önizleme sürümünü yalıtılmış bir Windows ortamında dene. İlk açılışta dil İngilizcedir. Ayarlardan Türkçeyi seçebilirsin.
+Argus Second Eye, Cahit Karahan'ın bağımsız olarak geliştirdiği bir Argus fork'udur. [Son sürümü indir](https://github.com/theomgdev/Argus-Second-Eye/releases/latest). Intel ve AMD işlemcili bilgisayarlarda x64, Windows on Arm cihazlarda ARM64 seç. İlk açılışta dil İngilizcedir. Ayarlardan Türkçeyi seçebilirsin.
 
 ### Bir portu hangi uygulama kullanıyor?
 
@@ -10,12 +10,12 @@ Argus Second Eye, Cahit Karahan'ın bağımsız olarak geliştirdiği bir Argus 
 
 Ağ trafiğini uygulama bazında ölçmek için ETW gerekir. Çekirdek sensörlerine ihtiyaç yoktur. Ayrıcalıklı hizmeti açmadan önce [yetki kapsamını](https://github.com/theomgdev/Argus-Second-Eye/blob/main/PRIVACY.md) oku.
 
-### Kesintiyi kaydet
-
-[[Network timeline]] sayfasında ölçüm komutları var. Kayıt dosyasını bilgisayarındaki **second-eye.html** sayfasına sürükle. Turuncu işaretler yanıt alınamayan örnekleri gösterir. Uygulama hızları için ETW gerekir. Modeme oturum açılmaz. **Try demo** düğmesi örnek veri üretir.
-
 ### Otomatik yayın ve güncelleme
 
 Kod değişiklikleri ana dala gönderildiğinde derleme, test, çift imza ve [GitHub yayını](https://github.com/theomgdev/Argus-Second-Eye/releases/latest) otomatik yürür. Üst projenin değişiklikleri inceleme olmadan içeri alınmaz. Kurulumlu sürümde ilk açılış adımını tamamla veya atla ve güncelleme denetimini açık bırak. Kurulum için onayın gerekir. Taşınabilir sürüm yalnızca bildirim gösterir.
 
 İlk yerel 0.9.2 önizlemesi farklı anahtarlara güvenir. Otomatik yayın kanalına geçmek için yayımlanmış sürümü bir kez indir. Windows yayıncı imzası yoktur. Windows güvenlik özelliklerini kapatma.
+
+### Ağ yavaşlamalarını inceleme
+
+Önce **Geçmiş** ekranında sorunun yaşandığı zaman aralığını seç. O sırada hangi uygulamaların veri gönderip aldığını kontrol et. Sorun tekrarlanıyorsa [[Diagnosing slowdowns]] rehberinde ek ölçüm seçeneklerini bulabilirsin.

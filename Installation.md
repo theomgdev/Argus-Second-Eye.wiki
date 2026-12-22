@@ -1,11 +1,12 @@
 ### Install or build
 
-Open [Second Eye releases](https://github.com/theomgdev/Argus-Second-Eye/releases/latest). Select the installer for your Windows architecture to use the update channel. For portable use select the executable without the setup suffix. Windows Authenticode signing is unavailable. Test in an isolated environment first and keep Windows protections enabled.
+[Download Argus Second Eye](https://github.com/theomgdev/Argus-Second-Eye/releases/latest) for your PC. Choose x64 for Intel and AMD, or ARM64 for Windows on Arm. Windows Authenticode signing is unavailable. Keep Windows security protections enabled.
 
+- **Installer** — Choose the file ending in `-setup.exe` for in-app updates. Use a protected Program Files directory for privileged features.
+- **Portable** — Choose the other executable for your architecture. Start as a standard user. Replace the file manually when a new version is available.
+- **Source** — Follow the [Windows build instructions](https://github.com/theomgdev/Argus-Second-Eye#build-on-windows). Each release includes `SOURCE.txt` with the commit used for the build.
 
-Follow the [source build instructions](https://github.com/theomgdev/Argus-Second-Eye#build-on-windows). Each [CI run](https://github.com/theomgdev/Argus-Second-Eye/actions/workflows/second-eye.yml) builds for x64 and ARM64. A successful build provides review artifacts. Match SOURCE.txt to the commit before testing.
-
-Use a disposable Windows environment for unsigned packages. Start with the portable binary at standard privileges. English is selected on first launch. Select a different language in Settings. To test privileged operations, use the installer in a protected Program Files folder.
+English is selected on first launch. You can change the language in Settings. If you used the early 0.9.2 preview, download a published build once to switch to the new update keys.
 
 ### Choose a permission level
 

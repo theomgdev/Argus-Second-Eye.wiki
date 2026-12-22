@@ -13,3 +13,7 @@ Record when the problem began and ended, including the UTC offset. Compare the s
 | Gateway stays reachable while outside requests fail | Compare router DSL uptime and PPP events. An ISP fault is one possibility. |
 
 Current sockets and historic traffic totals answer different questions. The task manager cannot infer past peers from byte counters. Keep the original measurements and avoid posting full endpoint data publicly.
+
+### Optional experiment
+
+If the issue keeps coming back, the [[Network timeline]] experiment can record gateway response times and TCP retransmissions alongside application traffic. It runs separately in PowerShell and a browser. The desktop app works without it.

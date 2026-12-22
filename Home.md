@@ -1,14 +1,16 @@
 ## Argus Second Eye
 
-An independent Windows task manager fork by **Cahit Karahan**, based on [Argus](https://github.com/Ray-lea/Argus). Developer preview for Windows x64 and ARM64.
+[Download for Windows x64 or ARM64](https://github.com/theomgdev/Argus-Second-Eye/releases/latest) · [[Türkçe]]
 
-| Goal | Start here |
+Start in **Processes** to see which programs are busy. Select a process to inspect its details. Open **Connections** to see the addresses and ports it uses, or **History** to revisit a slowdown.
+
+| Goal | Guide |
 | --- | --- |
-| Build a copy and understand permissions | [[Installation]] |
-| See which application owns a live port | [[Network access]] |
-| Record and visualize connection quality | [[Network timeline]] |
+| Choose an installer and understand permissions | [[Installation]] |
 | Investigate a slowdown after the fact | [[Diagnosing slowdowns]] |
-| Understand how updates are accepted | [[Review and updates]] |
-| Türkçe başlangıç ve ağ izni | [[Türkçe]] |
+| Let a local MCP client look up a port | [[Network access]] |
+| Understand how updates are reviewed and delivered | [[Review and updates]] |
+
+Maintained by [Cahit Karahan](https://github.com/theomgdev) as an independent fork of [Argus](https://github.com/Ray-lea/Argus).
 
 [Repository](https://github.com/theomgdev/Argus-Second-Eye) · [Review record](https://github.com/theomgdev/Argus-Second-Eye/blob/main/REVIEW.md) · [Ask a question](https://github.com/theomgdev/Argus-Second-Eye/discussions) · [Private report](https://github.com/theomgdev/Argus-Second-Eye/security/advisories/new)
