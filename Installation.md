@@ -1,4 +1,7 @@
-### Build and run
+### Install or build
+
+Open [Second Eye releases](https://github.com/theomgdev/Argus-Second-Eye/releases/latest). Select the installer for your Windows architecture to use the update channel. For portable use select the executable without the setup suffix. Windows Authenticode signing is unavailable. Test in an isolated environment first and keep Windows protections enabled.
+
 
 Follow the [source build instructions](https://github.com/theomgdev/Argus-Second-Eye#build-on-windows). Each [CI run](https://github.com/theomgdev/Argus-Second-Eye/actions/workflows/second-eye.yml) builds for x64 and ARM64. A successful build provides review artifacts. Match SOURCE.txt to the commit before testing.
 

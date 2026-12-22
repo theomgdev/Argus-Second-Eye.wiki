@@ -13,3 +13,9 @@ Ağ trafiğini uygulama bazında ölçmek için ETW gerekir. Çekirdek sensörle
 ### Kesintiyi kaydet
 
 [[Network timeline]] sayfasında ölçüm komutları var. Kayıt dosyasını bilgisayarındaki **second-eye.html** sayfasına sürükle. Turuncu işaretler yanıt alınamayan örnekleri gösterir. Uygulama hızları için ETW gerekir. Modeme oturum açılmaz. **Try demo** düğmesi örnek veri üretir.
+
+### Otomatik yayın ve güncelleme
+
+Kod değişiklikleri ana dala gönderildiğinde derleme, test, çift imza ve [GitHub yayını](https://github.com/theomgdev/Argus-Second-Eye/releases/latest) otomatik yürür. Üst projenin değişiklikleri inceleme olmadan içeri alınmaz. Kurulumlu sürümde ilk açılış adımını tamamla veya atla ve güncelleme denetimini açık bırak. Kurulum için onayın gerekir. Taşınabilir sürüm yalnızca bildirim gösterir.
+
+İlk yerel 0.9.2 önizlemesi farklı anahtarlara güvenir. Otomatik yayın kanalına geçmek için yayımlanmış sürümü bir kez indir. Windows yayıncı imzası yoktur. Windows güvenlik özelliklerini kapatma.
