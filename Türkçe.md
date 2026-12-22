@@ -1,0 +1,11 @@
+### İlk kullanım
+
+Argus Second Eye, Cahit Karahan'ın bağımsız olarak geliştirdiği bir Argus fork'udur. Önizleme sürümünü yalıtılmış bir Windows ortamında dene. İlk açılışta dil İngilizcedir. Ayarlardan Türkçeyi seçebilirsin.
+
+### Bir portu hangi uygulama kullanıyor?
+
+**Ayarlar → Yapay zekâ erişimi** bölümünde önce istemci iznini, ardından **Canlı ağ bağlantılarını paylaş** seçeneğini aç. Bu ikinci izin aynı Windows hesabında çalışan uygun istemcilerin IP adreslerini ve portları okumasına izin verir. İstemci sonuçları model sağlayıcısına gönderebilir.
+
+`list_connections` aracında `{"port":443}` filtresini kullan. İşlem kimliğini `get_process` ile doğrula. Portun açık olması tek başına zararlı yazılım kanıtı değildir. Geçmiş ekranında uygulama başına trafik kaydı bulunabilir. Canlı bağlantı listesi geçmişte kapanmış bağlantıları geri getirmez.
+
+Ağ trafiğini uygulama bazında ölçmek için ETW gerekir. Çekirdek sensörlerine ihtiyaç yoktur. Ayrıcalıklı hizmeti açmadan önce [yetki kapsamını](https://github.com/theomgdev/Argus-Second-Eye/blob/main/PRIVACY.md) oku.

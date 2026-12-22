@@ -1,9 +1,13 @@
-# Argus Second Eye
+## Argus Second Eye
 
-An independent Windows task manager fork maintained by Cahit Karahan. Start with the [source and build guide](https://github.com/theomgdev/Argus-Second-Eye#readme).
+An independent Windows task manager fork by **Cahit Karahan**, based on [Argus](https://github.com/Ray-lea/Argus). Developer preview for Windows x64 and ARM64.
 
-## Investigate a slowdown
+| Goal | Start here |
+| --- | --- |
+| Build a copy and understand permissions | [[Installation]] |
+| See which application owns a live port | [[Network access]] |
+| Investigate a slowdown after the fact | [[Diagnosing slowdowns]] |
+| Understand how updates are accepted | [[Review and updates]] |
+| Türkçe başlangıç ve ağ izni | [[Türkçe]] |
 
-Compare process traffic in History with the current TCP and UDP table. Network sharing requires separate permission under **Settings → AI access**. A current socket cannot establish which application was connected yesterday.
-
-**Developer preview** · Test unsigned builds in an isolated Windows environment.
+[Repository](https://github.com/theomgdev/Argus-Second-Eye) · [Review record](https://github.com/theomgdev/Argus-Second-Eye/blob/main/REVIEW.md) · [Ask a question](https://github.com/theomgdev/Argus-Second-Eye/discussions) · [Private report](https://github.com/theomgdev/Argus-Second-Eye/security/advisories/new)
