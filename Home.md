@@ -6,6 +6,7 @@ An independent Windows task manager fork by **Cahit Karahan**, based on [Argus](
 | --- | --- |
 | Build a copy and understand permissions | [[Installation]] |
 | See which application owns a live port | [[Network access]] |
+| Record and visualize connection quality | [[Network timeline]] |
 | Investigate a slowdown after the fact | [[Diagnosing slowdowns]] |
 | Understand how updates are accepted | [[Review and updates]] |
 | Türkçe başlangıç ve ağ izni | [[Türkçe]] |

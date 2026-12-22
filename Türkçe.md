@@ -9,3 +9,7 @@ Argus Second Eye, Cahit Karahan'ın bağımsız olarak geliştirdiği bir Argus 
 `list_connections` aracında `{"port":443}` filtresini kullan. İşlem kimliğini `get_process` ile doğrula. Portun açık olması tek başına zararlı yazılım kanıtı değildir. Geçmiş ekranında uygulama başına trafik kaydı bulunabilir. Canlı bağlantı listesi geçmişte kapanmış bağlantıları geri getirmez.
 
 Ağ trafiğini uygulama bazında ölçmek için ETW gerekir. Çekirdek sensörlerine ihtiyaç yoktur. Ayrıcalıklı hizmeti açmadan önce [yetki kapsamını](https://github.com/theomgdev/Argus-Second-Eye/blob/main/PRIVACY.md) oku.
+
+### Kesintiyi kaydet
+
+[[Network timeline]] sayfasında ölçüm komutları var. Kayıt dosyasını bilgisayarındaki **second-eye.html** sayfasına sürükle. Turuncu işaretler yanıt alınamayan örnekleri gösterir. Uygulama hızları için ETW gerekir. Modeme oturum açılmaz. **Try demo** düğmesi örnek veri üretir.
